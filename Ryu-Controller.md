@@ -18,3 +18,15 @@ In Ubuntu 12.04.4 environment, it would require all of the following packages in
 6. six
 7. stevedore
 8. WebOb
+
+all the above packages can be found in "https://pypi.python.org/pypi"
+
+after download the package, and scp to the internal controller host.
+
+use the following command to unzip the package and install it.
+
+`tar zxvf <package_name>`
+
+`cd <package_name>`
+
+`sudo python setup.py install`
