@@ -25,8 +25,6 @@ after download the package, and scp to the internal controller host.
 
 use the following command to unzip the package and install it.
 
-`tar zxvf <package_name>`
-
-`cd <package_name>`
-
-`sudo python setup.py install`
+    tar zxvf <package_name>
+    cd <package_name>
+    sudo python setup.py install
