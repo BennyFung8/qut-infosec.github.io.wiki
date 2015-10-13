@@ -28,3 +28,22 @@ use the following command to unzip the package and install it.
     tar zxvf <package_name>
     cd <package_name>
     sudo python setup.py install
+
+____
+
+## Run Ryu Controller
+
+There are some example scripts in the Ryu controller installation file. 
+
+for example, "rest_topology.py", you can find the script location by using 
+
+    locate rest_topology.py
+
+After you locate the scripts location, go to that document and run the following command
+    
+    sudo ryu-manager rest_topology.py ofctl_rest.py simple_switch_13.py
+
+If Ryu Controller start normally, you should see the following information
+
+qwerty
+
